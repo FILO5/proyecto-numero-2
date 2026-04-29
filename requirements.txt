@@ -1,0 +1,12 @@
+# =============================================================
+# DEPENDENCIAS DEL PROYECTO
+# =============================================================
+
+# Framework web principal
+flask>=3.0.0
+
+# Driver oficial de Python para MongoDB
+pymongo>=4.6.0
+
+# Generación de reportes PDF
+reportlab>=4.0.0

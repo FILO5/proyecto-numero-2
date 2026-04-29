@@ -1,0 +1,33 @@
+# Entornos virtuales
+venv/
+.env/
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.swp
+
+# IDEs
+.vscode/
+.idea/
